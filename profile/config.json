@@ -1,0 +1,161 @@
+{
+  "username": "Vrajm12",
+  "displayName": "VEERAJ",
+  "role": "Founder & Systems Architect building multi-tenant SaaS & AI tools",
+  "location": "Pune, India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "shipping lumen-coder, a local AI studio powered by Ollama & RAG",
+      "date": "today"
+    },
+    {
+      "message": "building BharatPII multilingual NLP & automated NSE workflows",
+      "date": "this week"
+    },
+    {
+      "message": "shipped PrivIoT Shield for autonomous IoT security & ETSI audits",
+      "date": "last month"
+    },
+    {
+      "message": "architected TriHub & Enrollix multi-tenant ERP/CRM platforms",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "published ML-RDM ransomware defense research preprint on MDPI",
+      "date": "Feb 2026"
+    },
+    {
+      "message": "init: founded Triverse Solutions, systems architect in Pune",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Python", "slug": "python" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "NestJS", "slug": "nestjs" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Flutter", "slug": "flutter" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Prisma", "slug": "prisma" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Git", "slug": "git" }
+  ],
+  "projects": [
+    {
+      "name": "lumen-coder",
+      "url": "https://github.com/Vrajm12/lumen-coder",
+      "description": "Local AI Studio powered by Ollama with Agent Mode, @codebase RAG & Diff Apply.",
+      "language": "TypeScript",
+      "tags": ["Ollama", "RAG", "AI Studio"]
+    },
+    {
+      "name": "PrivIoT",
+      "url": "https://github.com/Vrajm12/PrivIoT",
+      "description": "Autonomous IoT cybersecurity, privacy auditing & ETSI EN 303 645 compliance platform.",
+      "language": "Python",
+      "tags": ["IoT Security", "NVD", "ETSI"]
+    },
+    {
+      "name": "trihub",
+      "url": "https://github.com/Vrajm12/trihub",
+      "description": "Multi-tenant unified CRM & higher-education ERP with tenant-scoped RBAC.",
+      "language": "TypeScript",
+      "tags": ["Multi-Tenant", "ERP", "RBAC"]
+    },
+    {
+      "name": "enrollix",
+      "url": "https://github.com/Vrajm12/enrollix",
+      "description": "CRM and student enrolment workflow engine powering Guruverse CRM.",
+      "language": "TypeScript",
+      "tags": ["CRM", "Workflows", "SaaS"]
+    },
+    {
+      "name": "bharat-pii",
+      "url": "https://github.com/Vrajm12/bharat-pii",
+      "description": "Multilingual Indian PII detection library with CRF models for privacy compliance.",
+      "language": "Python",
+      "tags": ["NLP", "Privacy", "CRF"]
+    },
+    {
+      "name": "india-day-trader",
+      "url": "https://github.com/Vrajm12/india-day-trader",
+      "description": "Automated NSE/BSE morning briefs & paper-first equity rotation workspace.",
+      "language": "Python",
+      "tags": ["NSE/BSE", "Automation", "FinTech"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "veerajmatnale.me",
+      "url": "https://veerajmatnale.me",
+      "icon": "globe"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Vrajm12",
+      "url": "https://github.com/Vrajm12",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "veerajmatnale1201",
+      "url": "https://www.linkedin.com/in/veerajmatnale1201/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "veerajmatnale@gmail.com",
+      "url": "mailto:veerajmatnale@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "venture": {
+    "name": "Triverse Solutions Pvt. Ltd.",
+    "role": "Director, Founder & CEO",
+    "url": "https://triversesolutions.co.in",
+    "summary": "Custom enterprise SaaS, multi-tenant ERP/CRM platforms & workflow automation.",
+    "location": "Pune & Maval, India",
+    "tags": ["Multi-Tenant SaaS", "ERP / CRM", "Automation"]
+  },
+  "research": {
+    "title": "ML-RDM Ransomware Defense",
+    "venue": "MDPI Preprints.org · 2026",
+    "doi": "10.20944/preprints202602.0398.v1",
+    "url": "https://doi.org/10.20944/preprints202602.0398.v1",
+    "summary": "Multi-layered resilient detection, containment & recovery against evolving ransomware.",
+    "tags": ["Cybersecurity", "ML Defense", "Published"]
+  },
+  "colors": {
+    "light": {
+      "card": "#F2FAFA",
+      "border": "#CCE7E8",
+      "tileBg": "#E6F4F4",
+      "tileBorder": "#BBDCDD",
+      "text": "#071D20",
+      "secondary": "#476D72",
+      "accent": "#089B96",
+      "squares": ["#DFEFEF", "#A9E4E2", "#5ACBC6", "#0FA39E", "#076363"],
+      "portrait": ["#DFEFEF", "#C2EBE9", "#94DCD9", "#5CC8C3", "#25AEA9", "#0D8A87", "#086262", "#043E40"]
+    },
+    "dark": {
+      "card": "#071114",
+      "border": "#132B31",
+      "tileBg": "#0B1A1F",
+      "tileBorder": "#18353D",
+      "text": "#EDFBFB",
+      "secondary": "#7FA8AD",
+      "accent": "#14E0D1",
+      "squares": ["#0D2025", "#0E4249", "#0E747B", "#14B8AD", "#38F2E2"],
+      "portrait": ["#0D2025", "#0C3339", "#0D5259", "#0E757C", "#109B9C", "#18C9BF", "#47EBE0", "#9CF9F2"]
+    }
+  }
+}
